@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101f19">
+<title>Muzamil Hussain — Full-Stack AI Engineer</title>
+<meta name="description" content="Muzamil Hussain, a full-stack AI engineer based in Lahore. Explore web applications built with React, Node.js, OpenAI, Gemini and retrieval-augmented generation.">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="preload" href="assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="main.js" defer></script>
+<script src="network.js" defer></script>
+</head>
+<body>
+<svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="dl" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+<symbol id="in" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.45 2H3.54C2.69 2 2 2.67 2 3.5v17c0 .83.69 1.5 1.54 1.5h16.91c.86 0 1.55-.67 1.55-1.5v-17c0-.83-.69-1.5-1.55-1.5ZM7.93 19H4.96V9.45h2.97ZM6.45 8.15a1.72 1.72 0 1 1 0-3.44 1.72 1.72 0 0 1 0 3.44ZM19.04 19h-2.97v-4.65c0-1.11-.02-2.54-1.55-2.54-1.56 0-1.8 1.21-1.8 2.46V19H9.76V9.45h2.85v1.31h.04a3.12 3.12 0 0 1 2.82-1.55c3 0 3.57 1.98 3.57 4.56Z"/></symbol>
+<symbol id="copy-icon" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h1"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="hamb" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.4"/><rect x="14" y="3" width="7" height="7" rx="1.4"/><rect x="3" y="14" width="7" height="7" rx="1.4"/><rect x="14" y="14" width="7" height="7" rx="1.4"/></symbol>
+</svg>
+<a class="skip" href="#work">Skip to projects</a>
+<header><div class="wrap bar">
+<a class="brand" href="#home" aria-label="Muzamil Hussain home"><img src="assets/muzamil.png" alt="Muzamil Hussain" width="44" height="44"><span>muzamil<b>.dev</b></span></a>
+<nav id="navigation" aria-label="Primary"><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#about">About</a></nav>
+<a class="btn outline" href="assets/Muzamil_Hussain_CV.pdf" download="Muzamil_Hussain_CV.pdf"><svg><use href="#dl"/></svg>Download CV</a>
+<button id="menu" aria-expanded="false" aria-controls="navigation" aria-label="Open menu"><svg><use href="#hamb"/></svg></button>
+</div></header>
+<main>
+<section class="hero" id="home">
+<div class="wrap intro">
+<div class="copy">
+<p class="hello"><span aria-hidden="true">//</span> Full-Stack AI Engineer</p>
+<h1>Muzamil<br>Hussain<span aria-hidden="true">_</span></h1>
+<p class="summary">I have 4+ years in web development. I build React and Node.js apps with AI chatbots, image analysis and retrieval-augmented generation (RAG).</p>
+<div class="actions"><a href="#work" class="btn primary"><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5M14 4l-4 16"/></svg>View projects</a><a class="btn secondary" href="#contact"><svg><use href="#mail"/></svg>Get in touch</a></div>
+<div class="meta"><span><svg><use href="#pin"/></svg>Lahore, Pakistan</span><i></i><a href="https://www.linkedin.com/in/muzamil-full-stack-aiengineer/" target="_blank" rel="noopener"><svg><use href="#in"/></svg>LinkedIn</a></div>
+</div>
+<div class="visual">
+<div class="visual-area">
+<canvas id="network" tabindex="0" aria-label="Interactive 3D network. Drag or use the arrow keys to rotate."></canvas>
+<div id="source" hidden><div class="filename">profile.ts</div><pre><code><b>const</b> profile = {
+  name: <i>"Muzamil Hussain"</i>,
+  role: <i>"Full-Stack AI Engineer"</i>,
+  basedIn: <i>"Lahore, Pakistan"</i>,
+  web: [<i>"React"</i>, <i>"Next.js"</i>, <i>"Node.js"</i>],
+  ai: [<i>"OpenAI"</i>, <i>"Gemini"</i>, <i>"RAG"</i>],
+  projects: [
+    <i>"PayChain"</i>,
+    <i>"Recyco Track"</i>,
+    <i>"Inzaar LMS"</i>
+  ]
+} <b>as const</b>;</code></pre></div>
+</div>
+<div class="visual-options">
+<div class="switch" role="group" aria-label="Hero view"><button id="model" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10"/></svg>3D</button><button id="code" aria-pressed="false">&lt;/&gt; Code</button></div>
+<button id="motion" aria-label="Pause animation"><svg viewBox="0 0 24 24"><path d="M8 5v14m8-14v14"/></svg></button>
+</div></div></div></section>
+<div class="techbar"><div class="wrap tech">
+<span><img src="assets/react.svg" alt="">React</span>
+<span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 16V8l10 13m-2-13v7"/></svg>Next.js</span>
+<span><i>TS</i>TypeScript</span>
+<span><img src="assets/nodedotjs.svg" alt="">Node.js</span>
+<span><img src="assets/mongodb.svg" alt="">MongoDB</span>
+<span><img src="assets/openai.svg" alt="">OpenAI</span>
+<span><svg viewBox="0 0 24 24"><path d="M12 1C11 8 8 11 1 12c7 1 10 4 11 11 1-7 4-10 11-11C16 11 13 8 12 1" fill="currentColor"/></svg>Gemini</span>
+</div></div>
+<section id="work" class="wrap block">
+<div class="heading"><h2>Selected projects</h2>
+<div class="filters" role="group" aria-label="Filter projects"><button data-kind="all" aria-pressed="true">All</button><button data-kind="ai" aria-pressed="false">AI apps</button><button data-kind="full" aria-pressed="false">Full-stack</button><button data-kind="front" aria-pressed="false">Frontend</button></div></div>
+<div id="gallery" aria-live="polite"></div>
+<button class="btn more" id="more" aria-expanded="false" aria-controls="gallery"><svg><use href="#plus"/></svg><span>Show all projects</span></button>
+</section>
+<div class="client wrap"><p>Client work in Dubai</p><a target="_blank" rel="noopener" href="https://coralplus.ae/">Coral Plus</a><a target="_blank" rel="noopener" href="https://itguy.ae/">ITGuy.ae</a></div>
+<section id="experience" class="tint"><div class="wrap block split"><div><h2>Experience</h2><p>4+ years in web development at <b>CallBackCrew</b>, from intern to Full-Stack AI Engineer.</p></div>
+<div class="timeline">
+<details open><summary><span>Full-Stack AI Engineer<small>Mar 2026 – Present</small></span></summary><p>I connect Next.js interfaces to OpenAI and Gemini through Node.js APIs. For chatbots, I build retrieval pipelines that find relevant records before the model answers. I also manage releases on AWS EC2 and Azure.</p></details>
+<details><summary><span>Full Stack Engineer<small>Jan 2025 – Mar 2026</small></span></summary><p>I designed REST endpoints and MongoDB schemas, added JWT authentication and connected external services. I deployed Node.js apps behind Nginx and managed them with PM2.</p></details>
+<details><summary><span>Frontend Developer<small>Jan 2023 – Dec 2024 · Part-time</small></span></summary><p>I turned design mockups into reusable React and Vue components, handled client-side state and connected screens to REST APIs. I also worked on page load times and cross-browser issues.</p></details>
+<details><summary><span>Web Development Intern<small>Jul 2022 – Dec 2022</small></span></summary><p>I contributed to MERN applications, building responsive layouts with JavaScript, Tailwind CSS and Bootstrap while learning Git and cloud deployment.</p></details>
+</div></div></section>
+<section id="skills" class="wrap block split"><div><h2>Technical skills</h2><p>I use OpenAI and Gemini APIs inside applications, and tools like Claude and Codex while developing them.</p></div>
+<dl>
+<dt>AI integration</dt><dd>OpenAI API, Gemini API, RAG, embeddings, Pinecone, vector search and image analysis</dd>
+<dt>Frontend</dt><dd>React, Next.js, Vue.js, TypeScript, JavaScript, Tailwind CSS, Redux Toolkit and React Query</dd>
+<dt>Backend &amp; data</dt><dd>Node.js, Express, REST, GraphQL, JWT, MongoDB and SQL</dd>
+<dt>Deployment</dt><dd>AWS EC2, Azure, Nginx, PM2, Hostinger, Netlify and Cloudflare</dd>
+<dt>AI coding tools</dt><dd>Claude, Codex, Cursor, Gemini and Antigravity</dd>
+</dl></section>
+<section id="about" class="tint"><div class="wrap block split"><div><img class="aboutpic" alt="Muzamil Hussain" loading="lazy" src="assets/muzamil.png"><h2>About me</h2><p>I’m Muzamil, a developer based in Lahore. I like building tools that help people make decisions. In PayChain, that means explaining a transfer’s risk before someone sends it. In Recyco Track, it means identifying scrap materials from a photo.</p><p>I earned a BS in Computer Science at the <b>University of Sahiwal</b> in 2026, with a CGPA of 3.82/4.00.</p></div>
+<div class="certs"><h3>Certifications</h3>
+<a href="https://www.coursera.org/account/accomplishments/verify/E3BOM3WDAW4C">Advanced Learning Algorithms <small>Stanford University &amp; DeepLearning.AI</small></a>
+<a href="https://verify.skilljar.com/c/ucw59i74ebw6">AI Fluency: Framework &amp; Foundations <small>Anthropic</small></a>
+<a href="https://www.coursera.org/account/accomplishments/verify/N9MT10V7FY13">Developing Front-End Applications with React <small>IBM</small></a>
+<a href="https://www.coursera.org/account/accomplishments/verify/A0BKNDE6RG0Y">Introduction to Software Engineering <small>IBM</small></a>
+<a href="https://www.credly.com/badges/05255984-47a8-423e-849c-1c9a44a05dc6/linked_in_profile">Software Engineering Essentials <small>IBM</small></a>
+</div></div></section>
+</main>
+<footer id="contact"><div class="wrap block"><h2>Get in touch</h2><p>Have a role or a project in mind? Let’s talk.</p>
+<div class="contactrow"><a id="email" href="mailto:im.muzamil.dev@gmail.com">im.muzamil.dev@gmail.com</a><button id="copy" aria-label="Copy email address" title="Copy email address"><svg><use href="#copy-icon"/></svg></button><span id="copied" role="status"></span></div>
+<div class="bottom"><a href="tel:+923030458064">+92 303 0458064</a><a href="https://www.linkedin.com/in/muzamil-full-stack-aiengineer/" target="_blank" rel="noopener"><svg><use href="#in"/></svg> LinkedIn</a><a href="#home">Back to top</a></div>
+</div></footer>
+<dialog id="detail" aria-labelledby="projectTitle"><button class="close" aria-label="Close project"><svg><use href="#close"/></svg></button><div id="case"></div></dialog>
+</body></html>
